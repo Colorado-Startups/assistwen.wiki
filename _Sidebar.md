@@ -1,4 +1,4 @@
-### Mailadriel Wiki
+### Assistwen Wiki
 
 - [[Home]]
 - [[Architecture]]
@@ -10,7 +10,7 @@
 
 ### Links
 
-- [Mailadriel Repo](https://github.com/Colorado-Startups/mailadriel)
+- [Assistwen Repo](https://github.com/Colorado-Startups/assistwen)
 - [Board #14](https://github.com/orgs/Colorado-Startups/projects/14)
-- [Issues](https://github.com/Colorado-Startups/mailadriel/issues)
-- [Mailadriel App Repo](https://github.com/Colorado-Startups/mailadriel-pro)
+- [Issues](https://github.com/Colorado-Startups/assistwen/issues)
+- [Assistwen App Repo](https://github.com/Colorado-Startups/assistwen-pro)
