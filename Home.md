@@ -29,5 +29,5 @@ flowchart LR
 | [Cloudflare and MCP](Cloudflare-and-MCP) | `$0` Free Workers + 1 SQLite Durable Object, 15m Cron, Streamable HTTP `/mcp` & `server.json` |
 | [AI Desktop Setup](AI-Desktop-Setup) | All 13+ AI Desktop Apps (`connect-ai.ts` + OpenAI Codex / Grok Build TOML + M365) |
 | [Ecosystem Alignment](Ecosystem-Alignment) | 100% TypeScript consolidation, `v2.0.0` Free Linux OSS release, [Board #14](https://github.com/orgs/Colorado-Startups/projects/14) |
-| [Next-Session Build & Dogfood](Next-Session-Build-and-Dogfood) | Completed launch build record (`S0`..`S15`, live `workers.dev` dogfood) |
+| [Next-Session Build & Dogfood](Next-Session-Build-and-Dogfood) | Shipped `v2.0.0` + PR `#53` record & `[1/1]` npm / MCP Directory handoff |
 | [Troubleshooting](Troubleshooting) | Dash checks, privacy gate, CASA exemption, sandbox compose, and board/issue flow |

@@ -16,5 +16,6 @@ flowchart LR
 | **Buyer GitHub Vault** | Done | `templates/buyer-vault/` + `assistwen-setup` (`npm pack` `gitignore` mapping tested) |
 | **Mirror Spire v2 HUD** | Done | `13,755 B` startup JS (`< 15,360 B`), lazy Chrono/Contacts/Style/Scrolls arenas |
 | **Chrome DevTools QA (`#43`)** | Done | `Accessibility 100`, `Best Practices 100`, `SEO 100`, `Agentic Browsing 100` |
-| **Edge Dogfood (`#33`)** | Done | `AssistwenSpire` DO live with `0 B` local MacBook SQLite DB |
-| **Linux OSS Release (`#38`)** | Done | Tagged & released `v2.0.0` (`npm publish` & MCP directory forms queued in Owner Queue) |
+| **Edge Dogfood (`#33`)** | Done | `AssistwenSpire` DO live at `assistwen-spire.coloradostartups.workers.dev` with `0 B` local MacBook SQLite DB |
+| **Worker Archival & Dedupe (`#53`)** | Done | Idempotent `Archive` / `Archive#<id>` lifecycle, cross-account `/api/hand` + `list_hand` dedupe, `<uid-%` folder scoping (`6/6` Worker tests) |
+| **Linux OSS Release (`#38`)** | Done (`v2.0.0`) | Tagged & released `v2.0.0` (`62` files, `114.9 kB`); open `[1/1]` handoff tracks `npm publish` & official MCP directories |
