@@ -8,3 +8,4 @@
 - [AI Desktop Setup](AI-Desktop-Setup)
 - [Next-Session Build & Dogfood](Next-Session-Build-and-Dogfood)
 - [Troubleshooting](Troubleshooting)
+- [Ecosystem Alignment](Ecosystem-Alignment)

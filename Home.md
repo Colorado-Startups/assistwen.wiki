@@ -20,3 +20,4 @@ flowchart LR
 | [AI Desktop Setup](AI-Desktop-Setup.md) | Canonical 8 allowed AI Desktop Apps (`connect-ai.mjs` + sandboxed ZIP) |
 | [Next-Session Build and Dogfood](Next-Session-Build-and-Dogfood.md) | Paused gaming app build blueprint (`G1` to `G3`) & pretend-customer dogfood plan |
 | [Troubleshooting](Troubleshooting.md) | Dash checks, privacy gate, CASA exemption, sandbox compose, and board/issue flow |
+| [Ecosystem Alignment](Ecosystem-Alignment) | Free Linux OSS, 13-surface MCP (`server.json`), lifted AI rules, TS 100% ([`#38`](https://github.com/Colorado-Startups/assistwen/issues/38), [Board #14](https://github.com/orgs/Colorado-Startups/projects/14)) |
